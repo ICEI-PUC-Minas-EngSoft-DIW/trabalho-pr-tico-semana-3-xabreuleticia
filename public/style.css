@@ -1,0 +1,74 @@
+
+h1 {
+    color: rgb(0, 0, 0);
+    font-size: 70px;
+    font-family:"Lucida Handwriting";
+    margin: 80px 0 10px 50px;
+}
+
+h2 {
+    color: rgb(0, 0, 0);
+    font-size: 45px;
+    font-family: "Copperplate";
+    margin: 30px 0 10px 40px;
+}
+
+h3 {
+    color: rgb(0, 0, 0);
+    font-size: 30px;
+    font-family: "Copperplate";
+    margin-top: 0px;
+    margin: 0 0 10px 60px;
+}
+
+p {
+    font-family: "Monaco";
+    margin: 0 0 10px 50px;
+}
+
+img {
+    width: 50%;
+    
+}
+
+ul {
+    font-family: "Monaco";
+    margin: 0 0 10px 50px;
+
+}
+
+#cabecario{
+    width: 100%;
+    height: 400px;
+    background-color: rgb(235, 183, 183);
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    border-bottom: 2px solid black;
+}
+
+#cabecario  img{
+    float: right;
+    width: auto;
+    height: 400px;
+    object-fit: cover;
+    padding-right: 60px;
+
+}
+
+#barra_lateral{
+    width: 30%;
+    background-color: rgb(255, 255, 255);
+    float: right;
+    height: 900px;
+}
+
+#corpo{
+    width: 69%;
+    background-color: rgb(255, 255, 255);
+    float: left;
+    height: 900px;
+    border-right: 2px solid black;
+}
+
+
